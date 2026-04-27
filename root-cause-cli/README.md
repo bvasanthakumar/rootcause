@@ -73,7 +73,6 @@ All runtime settings are environment-driven via `.env`.
 | `WEIGHT_STANDBY` | No | Standby contribution in vendor ranking score. |
 | `SHOW_RATIONALE` | No | Includes internal ranking rationale in output. |
 | `DEBUG_LLM` | No | Enables LLM debug logs. |
-| `HIDE_GEMINI` | No | Masks Gemini provider name in user-facing output. |
 
 ## Running the Application
 
